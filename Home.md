@@ -1,1 +1,1 @@
-Welcome to the cloudsync wiki!
+![](https://raw.githubusercontent.com/HolgerHees/cloudsync/master/wiki/images/screenshot.png)
